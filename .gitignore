@@ -1,0 +1,14 @@
+# OpenTofu working files and sensitive local artifacts. Keep .terraform.lock.hcl.
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+*.tfplan.*
+*.plan
+crash.log
+crash.*.log
+plan_output.txt
+.DS_Store
+Thumbs.db
