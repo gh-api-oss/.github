@@ -1,0 +1,15 @@
+[tools]
+opentofu = "latest"
+arbitre = "latest"
+rumdl = "latest"
+shellcheck = "latest"
+
+[tasks."lint:all"]
+description = "Run workflow, Markdown and OpenTofu format checks"
+depends = ["tofu:fmt"]
+run = ["arbitre", "rumdl fmt --check .", "rumdl check ."]
+
+[tasks."tofu:fmt"]
+description = "Check OpenTofu formatting"
+dir = "infra/github-org"
+run = "tofu fmt -check -recursive"
